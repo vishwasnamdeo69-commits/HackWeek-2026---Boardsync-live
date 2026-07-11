@@ -1,0 +1,112 @@
+/**
+ * BoardSync — Responsive
+ * Breakpoints: Desktop (default) → Tablet (≤1024px) → Mobile (≤640px)
+ */
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1024px) {
+  .brand__tagline {
+    display: none;
+  }
+
+  .workspace {
+    padding: var(--space-5);
+  }
+
+  .toolbar {
+    max-width: calc(100vw - var(--space-6));
+    overflow-x: auto;
+  }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 640px) {
+  .navbar {
+    padding: 0 var(--space-4);
+    height: 56px;
+  }
+
+  .brand__name {
+    font-size: var(--fs-md);
+  }
+
+  .presence {
+    display: none;
+  }
+
+  .connection-status__label {
+    display: none;
+  }
+
+  .btn--icon-label span:last-child {
+    display: none;
+  }
+
+  .workspace {
+    padding: var(--space-3);
+  }
+
+  .toolbar {
+    left: var(--space-3);
+    right: var(--space-3);
+    bottom: var(--space-4);
+    transform: none;
+    width: auto;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding: var(--space-2);
+  }
+
+  .toolbar__label {
+    display: none;
+  }
+
+  .brush-slider {
+    width: 56px;
+  }
+
+  .statusbar {
+    font-size: 10px;
+    padding: 0 var(--space-3);
+  }
+
+  .statusbar__item#statusCoords,
+  .statusbar__item#statusZoom {
+    display: none;
+  }
+
+  .toast-stack {
+    top: auto;
+    bottom: 84px;
+    right: var(--space-3);
+    left: var(--space-3);
+  }
+
+  .remote-cursor__label {
+    font-size: 9px;
+    padding: 1px 6px;
+  }
+
+  .modal {
+    width: calc(100vw - var(--space-6));
+    padding: var(--space-5);
+  }
+}
+
+/* ---------- Touch-friendly hit targets ---------- */
+@media (pointer: coarse) {
+  .tool-btn {
+    width: 42px;
+    height: 42px;
+  }
+
+  .toolbar__active-pill {
+    width: 42px;
+    height: 42px;
+  }
+
+  .color-swatch {
+    width: 24px;
+    height: 24px;
+  }
+}

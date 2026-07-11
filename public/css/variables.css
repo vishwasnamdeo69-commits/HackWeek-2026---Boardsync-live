@@ -1,0 +1,105 @@
+/**
+ * BoardSync — Design Tokens
+ * -------------------------
+ * Single source of truth for color, type, spacing, radius, shadow,
+ * and motion. Every other stylesheet reads from these variables —
+ * no raw hex values or magic numbers should appear outside this file.
+ */
+
+:root {
+  /* ---------- Color: surfaces ---------- */
+  --color-bg: #0A0A0C;
+  --color-bg-elevated: #101013;
+  --color-surface: #17171B;
+  --color-surface-2: #1E1E23;
+  --color-surface-hover: #26262D;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-strong: rgba(255, 255, 255, 0.14);
+
+  /* ---------- Color: text ---------- */
+  --color-text-primary: #F5F5F7;
+  --color-text-secondary: #9A9AA5;
+  --color-text-tertiary: #616169;
+  --color-text-on-accent: #FFFFFF;
+
+  /* ---------- Color: brand / accent ---------- */
+  --color-accent-1: #8B7CF6;   /* violet  */
+  --color-accent-2: #5B8DEF;   /* blue    */
+  --gradient-accent: linear-gradient(135deg, var(--color-accent-1), var(--color-accent-2));
+  --color-accent-solid: #7C6CF0;
+
+  /* ---------- Color: semantic ---------- */
+  --color-success: #34D399;
+  --color-danger: #F87171;
+  --color-warning: #FBBF24;
+
+  /* ---------- Color: canvas ---------- */
+  --color-canvas-surface: #FFFFFF;
+  --color-canvas-shadow: rgba(0, 0, 0, 0.55);
+
+  /* ---------- Typography ---------- */
+  --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --fs-xs: 0.6875rem;   /* 11px */
+  --fs-sm: 0.8125rem;   /* 13px */
+  --fs-md: 0.9375rem;   /* 15px */
+  --fs-lg: 1.0625rem;   /* 17px */
+  --fs-xl: 1.375rem;    /* 22px */
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* ---------- Spacing scale ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 48px;
+
+  /* ---------- Radius ---------- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 999px;
+
+  /* ---------- Shadow ---------- */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.45);
+  --shadow-canvas: 0 24px 64px -12px rgba(0, 0, 0, 0.6), 0 4px 16px rgba(0, 0, 0, 0.3);
+  --shadow-glow-accent: 0 0 0 1px rgba(139, 124, 246, 0.35), 0 8px 24px rgba(91, 141, 239, 0.25);
+
+  /* ---------- Glass ---------- */
+  --glass-bg: rgba(23, 23, 27, 0.72);
+  --glass-bg-strong: rgba(16, 16, 19, 0.82);
+  --glass-border: rgba(255, 255, 255, 0.09);
+  --glass-blur: 20px;
+
+  /* ---------- Motion ---------- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 420ms;
+
+  /* ---------- Z-index ---------- */
+  --z-navbar: 100;
+  --z-toolbar: 90;
+  --z-statusbar: 90;
+  --z-toast: 200;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+  }
+}

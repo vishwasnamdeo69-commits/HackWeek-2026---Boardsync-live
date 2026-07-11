@@ -1,0 +1,19 @@
+{
+  "name": "boardsync",
+  "version": "0.1.0",
+  "description": "BoardSync — Real-Time Collaborative Whiteboard (Phase 1 Foundation)",
+  "main": "server/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
